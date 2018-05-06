@@ -32,7 +32,7 @@ __Data requirements:__
     - Housing per zipcode: https://www.huduser.gov/portal/datasets/HUD_data_matrix.html
     - Census data at a block group level: http://opendata.atlantaregional.com/datasets/total-population-2016
     - Plot size data (from Atlanta GIS): https://dpcd-coaplangis.opendata.arcgis.com/datasets/parcels?geometry=-84.582%2C33.743%2C-84.256%2C33.793&selectedAttribute=ADDRESS2
-
+    - UPDATED 20180506 - Parcel data: https://dpcd-coaplangis.opendata.arcgis.com/datasets/npu
 
 ### Second Goal: Optimize Tree Canopy on main thoroughfares with upcoming bike lanes
 - Want to provide ideas of where to place new trees and where best trees currently are
